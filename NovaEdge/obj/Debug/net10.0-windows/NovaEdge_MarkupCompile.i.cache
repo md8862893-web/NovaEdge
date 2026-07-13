@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\App.xaml
-1-1644662438
+81064213164
 
-7-407242869
+111191606732
 209-1681633610
-Views\MainWindow.xaml;
+Themes\Buttons.xaml;Themes\Colors.xaml;Themes\Typography.xaml;Views\AboutView.xaml;Views\DashboardView.xaml;Views\MainWindow.xaml;Views\SettingsView.xaml;Views\ThemesView.xaml;
 
 False
 

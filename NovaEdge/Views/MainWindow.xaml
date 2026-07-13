@@ -5,8 +5,94 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:NovaEdge"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="MainWindow" Height="450" Width="800"
+        Background="{StaticResource BackgroundBrush}">
+    <Grid Background="{StaticResource BackgroundBrush}">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0"
+            Grid.ColumnSpan="2"
+            Background="{StaticResource SurfaceBrush}">
+
+            <TextBlock
+            Text="NovaEdge"
+            Style="{StaticResource HeadingTextStyle}"
+            VerticalAlignment="Center"
+            Margin="20,0"/>
+        </Border>
+
+        <!-- Sidebar -->
+        <Border Grid.Row="1"
+            Grid.Column="0"
+            Background="{StaticResource SurfaceBrush}">
+
+            <StackPanel Margin="15">
+
+                <Button Content="🏠 Dashboard"
+                    Style="{StaticResource PrimaryButtonStyle}"/>
+
+                <Button Content="🎵 Visualizer"
+                    Style="{StaticResource PrimaryButtonStyle}"/>
+
+                <Button Content="🎨 Themes"
+                    Style="{StaticResource PrimaryButtonStyle}"/>
+
+                <Button Content="⚙ Settings"
+                    Style="{StaticResource PrimaryButtonStyle}"/>
+
+                <Button Content="ℹ About"
+                    Style="{StaticResource PrimaryButtonStyle}"/>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- Content -->
+        <Grid Grid.Row="1"
+          Grid.Column="1">
+
+            <TextBlock
+            Text="Dashboard"
+            Style="{StaticResource TitleTextStyle}"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"/>
+
+        </Grid>
+
+        <!-- Footer -->
+        <Border Grid.Row="2"
+            Grid.ColumnSpan="2"
+            Background="{StaticResource SurfaceBrush}">
+
+            <Grid>
+
+                <TextBlock
+                Text="Ready"
+                Margin="15,0"
+                VerticalAlignment="Center"
+                Style="{StaticResource BodyTextStyle}"/>
+
+                <TextBlock
+                Text="Version 0.1 Alpha"
+                Margin="15,0"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Center"
+                Style="{StaticResource BodyTextStyle}"/>
+
+            </Grid>
+
+        </Border>
 
     </Grid>
 </Window>

@@ -3,11 +3,9 @@ C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\NovaEdge
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\NovaEdge.runtimeconfig.json
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\NovaEdge.dll
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\NovaEdge.pdb
-C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\MainWindow.g.cs
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\App.g.cs
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge_MarkupCompile.cache
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge_MarkupCompile.lref
-C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\MainWindow.baml
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.g.resources
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.AssemblyInfoInputs.cache
@@ -18,3 +16,13 @@ C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\refint\N
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.pdb
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.genruntimeconfig.cache
 C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\ref\NovaEdge.dll
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.csproj.AssemblyReference.cache
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\Themes\Colors.baml
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\Views\MainWindow.g.cs
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\App.baml
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\Views\MainWindow.baml
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.sourcelink.json
+C:\Users\ushor\source\repos\NovaEdge\NovaEdge\obj\Debug\net10.0-windows\NovaEdge.csproj.Up2Date

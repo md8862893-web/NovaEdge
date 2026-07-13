@@ -1,10 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using CommunityToolkit.Mvvm.ComponentModel;
 
-namespace NovaEdge.ViewModels
+namespace NovaEdge.ViewModels;
+
+public partial class MainViewModel : ObservableObject
 {
-    class Class1
-    {
-    }
+    [ObservableProperty]
+    private string _title = "NovaEdge";
 }
